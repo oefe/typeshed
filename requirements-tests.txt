@@ -13,7 +13,7 @@ pytype==2023.8.14; platform_system != "Windows" and python_version >= "3.8" and 
 ruff==0.0.280                                     # must match .pre-commit-config.yaml
 
 # Libraries used by our various scripts.
-aiohttp==3.8.5; python_version < "3.12"           # aiohttp can't be installed on 3.12 yet
+aiohttp==3.13.3; python_version < "3.12"           # aiohttp can't be installed on 3.12 yet
 packaging==23.1
 pathspec>=0.11.1
 pyyaml==6.0.1
